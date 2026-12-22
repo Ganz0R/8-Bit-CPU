@@ -1,0 +1,25 @@
+# Quartus Prime generated files
+db/
+incremental_db/
+output_files/
+*.qws
+
+# Questa generated files
+work/
+**/simulation/qsim/
+**/simulation/questa/
+*.wlf
+transcript
+
+# Icarus Verilog generated files
+build/
+*.vvp
+*.vcd
+*.fst
+
+# Backup files
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
